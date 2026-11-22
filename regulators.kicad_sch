@@ -160,183 +160,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -3736,7 +3559,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 199.39 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3748,7 +3571,7 @@
 		(fields_autoplaced yes)
 		(uuid "270a3def-90de-4e21-bf1f-ca3fc90dd1ef")
 		(property "Reference" "C15"
-			(at 203.2 84.2009 0)
+			(at 203.2 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3759,7 +3582,7 @@
 			)
 		)
 		(property "Value" "470uF"
-			(at 203.2 86.7409 0)
+			(at 203.2 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3769,7 +3592,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 200.3552 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3791,7 +3614,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3849,7 +3672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LM66100DCKR:SOT65P210X110-6N"
+		(property "Footprint" "footprints:SOT65P210X110-6N"
 			(at 54.61 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4040,7 +3863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LM66100DCKR:SOT65P210X110-6N"
+		(property "Footprint" "footprints:SOT65P210X110-6N"
 			(at 125.73 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5928,7 +5751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LM66100DCKR:SOT65P210X110-6N"
+		(property "Footprint" "footprints:SOT65P210X110-6N"
 			(at 55.88 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6414,7 +6237,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 127 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -6426,7 +6249,7 @@
 		(fields_autoplaced yes)
 		(uuid "bba47613-82a1-49eb-ae1a-c7fc4b9f3eb9")
 		(property "Reference" "C14"
-			(at 130.81 65.1509 0)
+			(at 130.81 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6437,7 +6260,7 @@
 			)
 		)
 		(property "Value" "220uF"
-			(at 130.81 67.6909 0)
+			(at 130.81 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6447,7 +6270,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127.9652 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6469,7 +6292,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 127 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6853,7 +6676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LM66100DCKR:SOT65P210X110-6N"
+		(property "Footprint" "footprints:SOT65P210X110-6N"
 			(at 124.46 170.18 0)
 			(hide yes)
 			(show_name no)

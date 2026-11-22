@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT"
+		(property "Footprint" "footprints:DIOM5436X330N"
 			(at 92.71 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3347,7 +3347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "LSM115JE3/TR13"
 			(at 92.71 44.45 0)
 			(hide yes)
 			(show_name no)
