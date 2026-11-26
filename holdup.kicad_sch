@@ -1168,7 +1168,7 @@
 		(uuid "8635c4a2-3b08-4d3e-8b19-56b91b8230b0")
 	)
 	(junction
-		(at 109.22 85.09)
+		(at 87.63 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec5dfd65-e102-4c50-9777-bdb243a44369")
@@ -1195,7 +1195,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 82.55) (xy 109.22 85.09)
+			(xy 87.63 82.55) (xy 87.63 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1225,7 +1225,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 85.09) (xy 109.22 85.09)
+			(xy 116.84 85.09) (xy 87.63 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1275,7 +1275,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 73.66) (xy 109.22 74.93)
+			(xy 87.63 73.66) (xy 87.63 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1305,7 +1305,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 73.66) (xy 109.22 73.66)
+			(xy 85.09 73.66) (xy 87.63 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1335,7 +1335,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 109.22 87.63)
+			(xy 87.63 85.09) (xy 87.63 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1441,7 +1441,7 @@
 	)
 	(global_label "VIN"
 		(shape input)
-		(at 106.68 73.66 180)
+		(at 85.09 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1451,7 +1451,7 @@
 		)
 		(uuid "a34a28b4-f768-467d-ba9d-2f3603018488")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.6709 73.66 0)
+			(at 79.0809 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1521,7 +1521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 196.5452 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1743,7 +1743,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 91.44 0)
+		(at 87.63 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1754,7 +1754,7 @@
 		(fields_autoplaced yes)
 		(uuid "3276e84c-451a-4c64-86ab-10eb91529f01")
 		(property "Reference" "R20"
-			(at 111.76 90.1699 0)
+			(at 90.17 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1765,7 +1765,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 111.76 92.7099 0)
+			(at 90.17 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1776,7 +1776,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 107.442 91.44 90)
+			(at 85.852 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1787,7 +1787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1798,7 +1798,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1809,7 +1809,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1820,7 +1820,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1831,7 +1831,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1842,7 +1842,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1853,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1864,7 +1864,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1875,7 +1875,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1886,7 +1886,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" ""
-			(at 109.22 91.44 0)
+			(at 87.63 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2267,7 +2267,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 95.25 0)
+		(at 87.63 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2278,7 +2278,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a17bfa9-a200-4c5b-a962-a1895075b104")
 		(property "Reference" "#PWR034"
-			(at 109.22 101.6 0)
+			(at 87.63 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2289,7 +2289,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 100.33 0)
+			(at 87.63 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2299,7 +2299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 95.25 0)
+			(at 87.63 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2310,7 +2310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 95.25 0)
+			(at 87.63 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2321,7 +2321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 95.25 0)
+			(at 87.63 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2669,7 +2669,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 78.74 0)
+		(at 87.63 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2680,7 +2680,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9021725-4d53-47ad-9e21-45f15fe80ed8")
 		(property "Reference" "R19"
-			(at 111.76 77.4699 0)
+			(at 90.17 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2691,7 +2691,7 @@
 			)
 		)
 		(property "Value" "68.1k"
-			(at 111.76 80.0099 0)
+			(at 90.17 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2702,7 +2702,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 107.442 78.74 90)
+			(at 85.852 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2713,7 +2713,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2724,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2735,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2746,7 +2746,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2757,7 +2757,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2768,7 +2768,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2779,7 +2779,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2790,7 +2790,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2801,7 +2801,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2812,7 +2812,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" ""
-			(at 109.22 78.74 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
