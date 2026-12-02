@@ -1371,6 +1371,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "use smth like B560C diode\n"
+		(exclude_from_sim no)
+		(at 88.9 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "19539e48-7fdc-4091-8eb8-9684042be787")
+	)
 	(junction
 		(at 134.62 90.17)
 		(diameter 0)
@@ -3336,7 +3346,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:DIOM5436X330N"
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 92.71 44.45 0)
 			(hide yes)
 			(show_name no)
